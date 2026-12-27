@@ -265,10 +265,10 @@ cliui@^9.0.1:
     strip-ansi "^7.1.0"
     wrap-ansi "^9.0.0"
 
-debug@^4:
-  version "4.4.3"
-  resolved "https://registry.yarnpkg.com/debug/-/debug-4.4.3.tgz#c6ae432d9bd9662582fce08709b038c58e9e3d6a"
-  integrity sha512-RGwwWnwQvkVfavKVt22FGLw+xYSdzARwm0ru6DhTVA3umU5hZc28V3kO4stgYryrTlLpuvgI9GiijltAjNbcqA==
+debug@^4, "debug@npm:@unabandoned/debug@^5.0.0":
+  version "5.0.0"
+  resolved "https://registry.yarnpkg.com/@unabandoned/debug/-/debug-5.0.0.tgz#5f7caaa81a3a1fbda9b7510c23599cb160d6f7ed"
+  integrity sha512-s3o5U4w5PQ0godUoNc7BujQxHVc1Qg4+SiC6ExDJm+eYYaTvadjteW1Fg2nzQnhzMdo4F672rQNWiOOWcUd2Uw==
   dependencies:
     ms "^2.1.3"
 
